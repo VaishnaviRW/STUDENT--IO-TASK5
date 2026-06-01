@@ -1,0 +1,21 @@
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <app-student-form
+          (emitUpadtestd)="getUpdateStd($event)"
+            [getEdit]="editObj"
+            (emitAddTodo)="getAddStd($event)"
+            ></app-student-form>
+        </div>
+
+          <div class="col-md-8">
+            <app-student-table
+            (emitEditStd)="getEditStd($event)"
+            (emitRemovestd)="getRemoveStd($event)"
+            [getstd]="StdArr"
+            ></app-student-table>
+        </div>
+    </div>
+</div>
